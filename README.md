@@ -47,52 +47,31 @@ Gosto de construir a interface e também o que está por trás dela: API, banco,
 
 ## Coisas que eu construí · Things I built
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+<a href="https://opsboard-sage.vercel.app"><img src="assets/card-opsboard.svg" alt="OpsBoard" width="400"/></a>
+<a href="https://taskdeck-flax.vercel.app"><img src="assets/card-taskdeck.svg" alt="taskdeck" width="400"/></a>
+</div>
 
-<a href="https://opsboard-sage.vercel.app"><img src="assets/card-opsboard.svg" alt="OpsBoard" width="100%"/></a>
-
-Painel de ordens de serviço full-stack: login com JWT, dois perfis, fluxo de status com controle de concorrência e importação/exportação de CSV. Mais de 1.100 testes e CI com 6 jobs.
+**OpsBoard** · Painel de ordens de serviço full-stack: login com JWT, dois perfis, fluxo de status com controle de concorrência e importação/exportação de CSV. Mais de 1.100 testes e CI com 6 jobs.
 <br/>*Full-stack service-order dashboard: JWT login, two roles, status flow with concurrency control and CSV import/export. 1,100+ tests and a 6-job CI.*
+<br/>[Ver ao vivo](https://opsboard-sage.vercel.app) · [Código](https://github.com/Name-Less-Dev/opsboard) · [API docs](https://opsboard-api-yo0n.onrender.com/docs)
 
-[Ver ao vivo](https://opsboard-sage.vercel.app) · [Código](https://github.com/Name-Less-Dev/opsboard) · [API docs](https://opsboard-api-yo0n.onrender.com/docs)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://taskdeck-flax.vercel.app"><img src="assets/card-taskdeck.svg" alt="taskdeck" width="100%"/></a>
-
-App de tarefas em cartas, instalável e offline (PWA), com dados validados e mais de 1.200 testes em Chromium, Firefox e WebKit.
+**taskdeck** · App de tarefas em cartas, instalável e offline (PWA), com dados validados e mais de 1.200 testes em Chromium, Firefox e WebKit.
 <br/>*Card-based task app, installable and offline (PWA), with validated data and 1,200+ tests on Chromium, Firefox and WebKit.*
+<br/>[Ver ao vivo](https://taskdeck-flax.vercel.app) · [Código](https://github.com/Name-Less-Dev/taskdeck)
 
-[Ver ao vivo](https://taskdeck-flax.vercel.app) · [Código](https://github.com/Name-Less-Dev/taskdeck)
+<div align="center">
+<a href="https://github.com/Name-Less-Dev/storyboard-api"><img src="assets/card-storyboard-api.svg" alt="Storyboard API" width="400"/></a>
+<a href="https://matheusbezerra-portfolio.vercel.app"><img src="assets/card-portfolio.svg" alt="Portfólio" width="400"/></a>
+</div>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://github.com/Name-Less-Dev/storyboard-api"><img src="assets/card-storyboard-api.svg" alt="Storyboard API" width="100%"/></a>
-
-API REST em Python que gera roteiros de vídeo para campanhas de marketing. O LLM fica atrás de uma interface, com um gerador falso nos testes (150 testes, CI).
+**Storyboard API** · API REST em Python que gera roteiros de vídeo para campanhas de marketing. O LLM fica atrás de uma interface, com um gerador falso nos testes (150 testes, CI).
 <br/>*Python REST API that generates video storyboards for marketing campaigns. The LLM sits behind an interface, with a fake generator in tests (150 tests, CI).*
+<br/>[Código](https://github.com/Name-Less-Dev/storyboard-api)
 
-[Código](https://github.com/Name-Less-Dev/storyboard-api)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://matheusbezerra-portfolio.vercel.app"><img src="assets/card-portfolio.svg" alt="Portfólio" width="100%"/></a>
-
-Meu portfólio: um hero 3D com seis dados de RPG que reagem ao mouse, em Next.js e React Three Fiber.
+**Portfólio** · Meu portfólio: um hero 3D com seis dados de RPG que reagem ao mouse, em Next.js e React Three Fiber.
 <br/>*My portfolio: a 3D hero with six RPG dice that react to the mouse, built with Next.js and React Three Fiber.*
-
-[Ver ao vivo](https://matheusbezerra-portfolio.vercel.app) · [Código](https://github.com/Name-Less-Dev/portfolio)
-
-</td>
-</tr>
-</table>
+<br/>[Ver ao vivo](https://matheusbezerra-portfolio.vercel.app) · [Código](https://github.com/Name-Less-Dev/portfolio)
 
 <div align="center"><img src="assets/divider.svg" alt="" width="100%"/></div>
 
